@@ -1,1 +1,1 @@
-Welcome to the ramsay wiki!
+Welcome to the shop-chop wiki!
